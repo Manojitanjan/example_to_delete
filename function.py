@@ -1,4 +1,4 @@
-def greet():
+def greet(name):
     print("Hello World")
 
-greet()
+greet("Onka")
